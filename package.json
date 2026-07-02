@@ -1,0 +1,13 @@
+{
+  "name": "dmart",
+  "version": "1.0.0",
+  "description": "DMart mini project - Product, Customer, Employee, Payment modules",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2"
+  }
+}
